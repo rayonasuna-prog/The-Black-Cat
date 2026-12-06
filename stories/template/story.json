@@ -143,23 +143,95 @@
       "folder": "",
       "icon": ""
     },
-    "whatsapp",
+    {
+      "id": "whatsapp",
+      "name": "WhatsApp",
+      "installed": true,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
     "instagram",
     "tiktok",
     "twitter",
-    "telegram",
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "installed": true,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
     "discord",
     "youtube",
     "line",
-    "snapchat",
-    "facebook",
-    "messenger",
-    "reddit",
+    {
+      "id": "snapchat",
+      "name": "Snapchat",
+      "installed": true,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "installed": true,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "messenger",
+      "name": "Messenger",
+      "installed": true,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "installed": true,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
     "spotify",
     "netflix",
-    "pinterest",
-    "threads",
-    "kakao"
+    {
+      "id": "pinterest",
+      "name": "Pinterest",
+      "installed": true,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "threads",
+      "name": "Threads",
+      "installed": true,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "kakao",
+      "name": "KakaoTalk",
+      "installed": true,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    }
   ],
   "contacts": [
     {
