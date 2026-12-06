@@ -283,7 +283,7 @@ function PhoneRuntime({
       setPinOpen(false);
       event("password", pin);
     } else {
-      setPinError("密码不正确");
+      setPinError(work.phone.passcodeHint ? `密碼錯誤｜提示：${work.phone.passcodeHint}` : "密碼錯誤");
       setPinOpen(true);
     }
   };
