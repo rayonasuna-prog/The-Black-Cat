@@ -39,6 +39,11 @@
           "type": "string",
           "maxLength": 12
         },
+        "passcodeHint": {
+          "type": "string",
+          "maxLength": 120,
+          "default": ""
+        },
         "wallpaper": {
           "type": "string"
         },
