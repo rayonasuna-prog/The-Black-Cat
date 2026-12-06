@@ -13,6 +13,7 @@ export function createWork(title = "雨停之前"): Work {
     phone: {
       owner: "林知夏",
       passcode: "",
+      passcodeHint: "",
       wallpaper: "sage",
       theme: "light",
       time: "09:41",
