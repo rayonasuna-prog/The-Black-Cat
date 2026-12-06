@@ -100,6 +100,7 @@ export const workSchema = z.object({
       .regex(/^\d{4}-\d{2}-\d{2}$/)
       .optional(),
     passcode: z.string().max(12),
+    passcodeHint: z.string().max(120).default(""),
     wallpaper: z.string(),
     theme: z.enum(["light", "dark"]),
     time: z.string(),
