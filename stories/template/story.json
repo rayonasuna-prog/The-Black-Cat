@@ -7,6 +7,8 @@
   "phone": {
     "owner": "机主",
     "date": "2026-10-25",
+    "passcode": "1017",
+    "passcodeHint": "重要的日子",
     "time": "09:41",
     "battery": 94,
     "network": "5G",
