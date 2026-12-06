@@ -517,6 +517,34 @@ function PhoneRuntime({
               />
             )}
           </AnimatePresence>
+          {!locked && !creator && s.variables.accessNoticeDismissed !== true && (
+            <div
+              className="access-notice-overlay"
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="access-notice-title"
+            >
+              <div className="access-notice-card">
+                <p id="access-notice-title">目前您可查看：</p>
+                <p className="access-notice-apps">備忘錄、LINE、相簿</p>
+                <button
+                  type="button"
+                  onClick={() => {
+                    const current = runtimeRef.current;
+                    update({
+                      ...current,
+                      variables: {
+                        ...current.variables,
+                        accessNoticeDismissed: true,
+                      },
+                    });
+                  }}
+                >
+                  OK
+                </button>
+              </div>
+            </div>
+          )}
           {folder && (
             <div className="folder-overlay" onClick={() => setFolder("")}>
               <h2>{folder}</h2>
