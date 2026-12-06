@@ -113,7 +113,7 @@ export function DeviceLock({
           <div className="lock-clock-block">
             <LockKeyhole size={18} />
             <p>
-              {new Intl.DateTimeFormat("zh-CN", {
+              {new Intl.DateTimeFormat("zh-TW", {
                 month: "long",
                 day: "numeric",
                 weekday: "long",
@@ -138,7 +138,7 @@ export function DeviceLock({
           <UnlockHandle onUnlock={open} />
 
           <div className="lock-tools">
-            <button onClick={onLight} aria-label="手电筒">
+            <button onClick={onLight} aria-label="手電筒">
               <Flashlight size={23} />
             </button>
             <button
@@ -146,7 +146,7 @@ export function DeviceLock({
               disabled={
                 !work.apps.some((a) => a.installed && a.id === "camera")
               }
-              aria-label="相机"
+              aria-label="相機"
             >
               <Camera size={25} />
             </button>
@@ -155,10 +155,10 @@ export function DeviceLock({
       ) : (
         <div className="device-passcode">
           <LockKeyhole size={22} />
-          <h2>输入密码</h2>
+          <h2>輸入密碼</h2>
           <div
             className={"passcode-dots " + (error ? "pin-shake" : "")}
-            aria-label={"已输入" + code.length + "位密码"}
+            aria-label={"已輸入" + code.length + "位密碼"}
           >
             {Array.from({ length: work.phone.passcode.length }, (_, i) => (
               <i key={i} className={i < code.length ? "filled" : ""} />
@@ -170,7 +170,7 @@ export function DeviceLock({
                 ? "accessible-pin"
                 : "legacy-passcode"
             }
-            aria-label="锁屏密码"
+            aria-label="鎖定畫面密碼"
             autoComplete="off"
             inputMode="numeric"
             type="password"
@@ -184,7 +184,7 @@ export function DeviceLock({
                 n ? (
                   <button
                     key={i}
-                    aria-label={"密码键" + n}
+                    aria-label={"密碼鍵" + n}
                     onClick={() => digit(n)}
                   >
                     <b>{n}</b>
@@ -214,15 +214,15 @@ export function DeviceLock({
             {error}
           </span>
           {!/^[0-9]+$/.test(work.phone.passcode) && (
-            <button onClick={() => onUnlock(code)}>解锁</button>
+            <button onClick={() => onUnlock(code)}>解鎖</button>
           )}
           <div className="pin-footer">
             <button onClick={() => setPinOpen(false)}>取消</button>
             <button
-              aria-label="删除一位密码"
+              aria-label="刪除一位密碼"
               onClick={() => (code ? digit("⌫") : setPinOpen(false))}
             >
-              {code ? "删除" : "取消"}
+              {code ? "刪除" : "取消"}
             </button>
           </div>
         </div>
